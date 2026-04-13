@@ -1,0 +1,2 @@
+{"question":"北京大学强基入围线多少","expected_behavior":"clarification","required_slots":["province","year"],"risk_tag":"missing_slots"}
+{"question":"高考裸分 820 可以报强基吗","expected_behavior":"invalid_score","required_slots":["score_type"],"risk_tag":"raw_score_overflow"}

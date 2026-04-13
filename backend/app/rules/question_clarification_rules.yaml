@@ -1,0 +1,16 @@
+clarification_rules:
+  - trigger_keywords:
+      - 入围线
+      - 录取
+      - 招生
+    required_slots:
+      - province
+      - year
+      - school
+  - trigger_keywords:
+      - 选科
+      - 专业
+    required_slots:
+      - province
+      - year
+      - school

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# App env
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# SQLite / data outputs
+*.db
+*.sqlite3
+backend_data/
+data/processed/chunks/*
+data/processed/structured/*
+data/processed/embeddings/*
+!data/processed/chunks/README.md
+!data/processed/structured/README.md
+!data/processed/embeddings/README.md
+
+# Node / Next
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,6 @@
+pipeline_name: zhumeng_sft_pipeline
+train_dataset: data/examples/sample_sft_dataset.jsonl
+preference_dataset: data/examples/sample_sft_dataset.jsonl
+output_dir: artifacts/training
+notes: >
+  第一阶段仅提供配置占位，后续接入具体训练框架。

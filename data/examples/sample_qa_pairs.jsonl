@@ -1,0 +1,2 @@
+{"question":"浙江考生想看 2025 年北京大学强基计划入围线","answer":"请先确认你关注的是高考裸分、加权入围分还是最终综合成绩。北京大学示例数据中入围分数类型为 weighted_entry。","province":"浙江","year":2025,"school":"北京大学","score_type":"weighted_entry"}
+{"question":"复旦大学 2025 强基有传统入围线吗","answer":"复旦大学示例模式为 pre_exam_special，传统出分后入围线概念可能不直接适用。","province":"上海","year":2025,"school":"复旦大学","score_type":"composite_score"}

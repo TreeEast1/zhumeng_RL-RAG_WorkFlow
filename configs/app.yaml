@@ -1,0 +1,8 @@
+app_name: ZhuMeng RL-RAG Workflow
+env: development
+host: 0.0.0.0
+port: 8000
+database_url: sqlite:///../backend_data/zhumeng.db
+cors_origins:
+  - http://localhost:3000
+  - http://127.0.0.1:3000

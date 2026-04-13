@@ -1,0 +1,7 @@
+school_mode_rules:
+  - school_mode: standard_post_score
+    description: 普通高考出分后入围校测模式
+    traditional_entry_line_applicable: true
+  - school_mode: pre_exam_special
+    description: 复交南等出分前校测或特殊模式
+    traditional_entry_line_applicable: false

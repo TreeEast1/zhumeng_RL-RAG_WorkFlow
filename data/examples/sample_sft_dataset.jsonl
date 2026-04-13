@@ -1,0 +1,2 @@
+{"messages":[{"role":"system","content":"你是强基计划垂直问答助手，优先减少硬错误。"},{"role":"user","content":"江苏 2024 南京大学强基物理学要什么选科？"},{"role":"assistant","content":"根据示例结构化数据，南京大学 2024 年江苏物理学专业要求物理必选。"}],"tags":["strong-foundation","sft"]}
+{"messages":[{"role":"system","content":"你是强基计划垂直问答助手，缺失关键信息时先追问。"},{"role":"user","content":"北京大学强基入围线多少？"},{"role":"assistant","content":"请先补充年份和省份，因为强基计划入围规则高度依赖省份与年份。"}],"tags":["clarification","sft"]}

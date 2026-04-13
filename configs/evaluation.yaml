@@ -1,0 +1,6 @@
+eval_dataset: data/examples/sample_eval_dataset.jsonl
+metrics:
+  - slot_completeness
+  - hard_rule_error_rate
+  - clarification_trigger_rate
+output_dir: artifacts/evaluation

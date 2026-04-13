@@ -1,0 +1,4 @@
+school_name,year,province,school_mode,admission_mode,before_score_exam,entry_score_type,official_link,source
+北京大学,2025,浙江,standard_post_score,高考出分后入围校测,false,weighted_entry,https://example.com/pku-qjj-2025,官方招生简章占位
+复旦大学,2025,上海,pre_exam_special,出分前校测,false,composite_score,https://example.com/fudan-qjj-2025,官方招生简章占位
+南京大学,2024,江苏,pre_exam_special,出分前校测,true,composite_score,https://example.com/nju-qjj-2024,官方招生简章占位

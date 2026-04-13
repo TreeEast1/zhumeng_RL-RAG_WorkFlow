@@ -1,0 +1,9 @@
+score_rules:
+  - rule_name: gaokao_raw_max
+    score_type: gaokao_raw
+    operator: "<="
+    threshold: 750
+    invalid_message: 高考裸分通常不应超过 750
+  - rule_name: weighted_entry_hint
+    score_type: weighted_entry
+    remark: 该分数不是高考裸分
